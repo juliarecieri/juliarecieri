@@ -1,6 +1,5 @@
 <div align="center">
     <h1>Hello, stranger! ✨</h1>
-    
     <p>Data Science enthusiast | Analyzing, visualizing and trying to predict the future.</p>
 </div>
 
