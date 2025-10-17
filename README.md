@@ -1,26 +1,26 @@
 <div align="center">
-    <h1>Hello, stranger! ✨</h1>
-    <p>Data Science enthusiast | Analyzing, visualizing and trying to predict the future.</p>
+    <h1>Olá, estranho(a)! ✨</h1>
+    <p>Entusiasta de Ciência de Dados | Analisando, visualizando e tentando prever o futuro.</p>
 </div>
 
 ---
 
-### 🔍 My learning lab
+### 🔍 Meu laboratório de aprendizado
 
-I am currently embarking on an exciting journey to master **Data Science**. My focus right now is on building a solid foundation, learning how to turn raw data into actionable insights.
+Estou atualmente embarcando em uma jornada empolgante para dominar a **Ciência de Dados**. Meu foco agora é construir uma base sólida, aprendendo a transformar dados brutos em *insights* acionáveis.
 
-- 📈 **Currently focus:** I'm deep diving into **Phyton**.
-- 🎯 **Goal:** To transform curiosity into knowledge and knowledge into robust Machine Learning models!
+- 📈 **Foco atual:** Estou mergulhando fundo em **Python**.
+- 🎯 **Objetivo:** Transformar curiosidade em conhecimento e conhecimento em modelos robustos de *Machine Learning*!
 
 ---
 
-### 🧠 My analytical toolkit (The Tech Stack)
+### 🧠 Meu kit de ferramentas analíticas (*The Tech Stack*)
 
-Below are the primary technologies I'm using (or intensely learning) in my Data Science pipeline.
+Abaixo estão as principais tecnologias que estou usando (ou aprendendo intensamente) no meu *pipeline* de Ciência de Dados.
 
 <div align="center">
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-    <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-    <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+    <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
 </div>
 
